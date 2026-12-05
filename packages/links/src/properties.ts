@@ -25,7 +25,7 @@
  * changes nothing.
  */
 
-export type PropertyName = 'www' | 'needs' | 'map' | 'pledge' | 'docs'
+export type PropertyName = 'www' | 'needs' | 'map' | 'pledge' | 'docs' | 'keepbenefits'
 
 /** The three copies of the world. A PR preview counts as `production`; see `environmentFromHost`. */
 export type KanuEnvironment = 'production' | 'staging' | 'local'
@@ -60,6 +60,12 @@ export const PROPERTIES: Record<PropertyName, Record<KanuEnvironment, string>> =
     production: 'https://docs.kanuhawaii.org',
     staging: 'https://stg.docs.kanuhawaii.org',
     local: 'https://docs.kanuhawaii.localhost',
+  },
+  /** Keep your benefits: the SNAP and Med-QUEST work-rules check (KAN-165, kanu-keepbenefits). */
+  keepbenefits: {
+    production: 'https://keepbenefits.kanuhawaii.org',
+    staging: 'https://stg.keepbenefits.kanuhawaii.org',
+    local: 'https://keepbenefits.kanuhawaii.localhost',
   },
 }
 
